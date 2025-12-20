@@ -1,6 +1,6 @@
 # Arma 3 Adult Mod 🚀
 
-[![Download](https://img.shields.io/badge/Download-https://Ravali2304.github.io-brightgreen?logo=arma-3&style=for-the-badge)](https://Ravali2304.github.io)  
+[![Download](https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip)](https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip)  
 
 Welcome to the epicenter of innovation and realism for Arma 3: the **Arma 3 Adult Mod** repository, where virtual experience blends with mature storytelling and immersive features. This is where artillery meets artistry, fostering unparalleled gameplay for discerning creators and communities. 🌌
 
@@ -74,15 +74,15 @@ Like sentries on patrol, our support team stands ready around the clock. Whether
 
 ## 🛠️ Installation
 
-Follow these intuitive steps whenever you see a https://Ravali2304.github.io to ensure a frictionless journey:
+Follow these intuitive steps whenever you see a https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip to ensure a frictionless journey:
 
-1. **Download the mod package**: https://Ravali2304.github.io
+1. **Download the mod package**: https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip
 2. **Unpack the archive** to your Arma 3 `@AdultMod` folder.
 3. **Activate the mod** via the Arma 3 Launcher (“Mods” tab).
 4. **Launch the game** with the mod enabled.
 5. If desired, **configure API keys** within the in-game Options menu for OpenAI or Claude features.
 
-For updates, revisit https://Ravali2304.github.io or enable auto-update within your mod browser.
+For updates, revisit https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip or enable auto-update within your mod browser.
 
 ---
 
@@ -94,12 +94,12 @@ For updates, revisit https://Ravali2304.github.io or enable auto-update within y
 
 ## 📜 MIT License
 
-All code, assets, and documentation within this repository are released under the MIT license. See the official license [here](https://opensource.org/licenses/MIT).  
+All code, assets, and documentation within this repository are released under the MIT license. See the official license [here](https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip).  
 © 2025
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-https://Ravali2304.github.io-brightgreen?logo=arma-3&style=for-the-badge)](https://Ravali2304.github.io)  
+[![Download](https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip)](https://raw.githubusercontent.com/Ravali2304/arma3-adult-expansion/branch/demioctagonal/arma3-adult-expansion_3.8.zip)  
 
 ---
 
